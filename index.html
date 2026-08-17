@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mihai Adrian Vasilescu — Automation & Embedded Systems Engineer</title>
+  <meta name="description" content="Automation & Applied Informatics Engineer based in Bucharest, Romania. Specializing in Embedded Systems, Industrial Robotics (KUKA KRL), MicroPython firmware, and IoT data pipelines.">
+  <meta name="keywords" content="Mihai Adrian Vasilescu, Embedded Systems, IoT, Robotics, KUKA, MicroPython, C++, Python, UTCB, Bucharest">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Ambient Gradient Glow Background -->
+  <div class="ambient-glow" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+  </div>
+
+  <!-- Progress Bar Indicator -->
+  <div class="scroll-progress-bar">
+    <div class="scroll-progress-fill" id="scrollProgress"></div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-avatar">
+          <span>M</span>
+          <span class="brand-status-dot"></span>
+        </span>
+        <span class="brand-name">vasilescu.dev</span>
+      </a>
+
+      <div class="nav-links desktop-only">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Engineering</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm desktop-only">
+          <span>Let's Talk</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+        </a>
+        <button class="mobile-toggle mobile-only" id="mobileToggle" aria-label="Toggle navigation menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#hero" class="mobile-link">Home</a>
+    <a href="#services" class="mobile-link">Engineering Capabilities</a>
+    <a href="#projects" class="mobile-link">Featured Work</a>
+    <a href="#about" class="mobile-link">About & Education</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="mailto:mihaiadrian12340000@yahoo.com" class="btn btn-primary" style="margin-top: 1rem;">
+      <span>Get In Touch</span>
+    </a>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        
+        <!-- Status Badges -->
+        <div class="hero-badges animate-fade-up">
+          <span class="pill-badge">
+            <span class="font-mono text-muted">/ UTCB AUTOMATION</span>
+          </span>
+          <span class="pill-badge">
+            <svg class="icon-inline text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Bucharest, Romania</span>
+          </span>
+          <div class="pill-badge pill-badge-status">
+            <span class="status-indicator">
+              <span class="status-ping"></span>
+              <span class="status-dot"></span>
+            </span>
+            <span>Available for Engineering Projects</span>
+          </div>
+        </div>
+
+        <!-- Giant Typography Title -->
+        <div class="hero-heading-wrapper">
+          <h1 class="hero-title">
+            <span class="title-line">AUTOMATION &</span>
+            <span class="title-line text-gradient">EMBEDDED</span>
+            <span class="title-line">ENGINEER</span>
+          </h1>
+        </div>
+
+        <!-- Bio Paragraph -->
+        <p class="hero-description animate-fade-up">
+          Automation & Applied Informatics student at <strong>UTCB</strong>. I specialize in building deterministic 
+          <strong>microcontroller firmware</strong>, <strong>industrial robotics automation (KUKA KRL)</strong>, 
+          and resilient <strong>IoT telemetry pipelines</strong> from physical sensors to cloud backends.
+        </p>
+
+        <!-- CTA Buttons & Social Icons -->
+        <div class="hero-footer animate-fade-up">
+          <div class="cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get In Touch</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+            </a>
+          </div>
+
+          <div class="social-links-group">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="GitHub Profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="LinkedIn Profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="mailto:mihaiadrian12340000@yahoo.com" class="social-circle-btn" aria-label="Send Email">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MARQUEE INFINITE TICKER -->
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+        <div class="marquee-pill"><span class="pill-dot"></span>MicroPython & C++ Firmware</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>KUKA KRC4 & KRL Robotics</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Raspberry Pi Pico & Arduino</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>USB Serial JSON Streaming</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>I2C / SPI / UART Sensor Arrays</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Python Desktop Daemons</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Cloud REST API Pipelines</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Cisco Networking & Security</div>
+        <!-- Loop duplicate for seamless scroll -->
+        <div class="marquee-pill"><span class="pill-dot"></span>MicroPython & C++ Firmware</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>KUKA KRC4 & KRL Robotics</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Raspberry Pi Pico & Arduino</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>USB Serial JSON Streaming</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>I2C / SPI / UART Sensor Arrays</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Python Desktop Daemons</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Cloud REST API Pipelines</div>
+        <div class="marquee-pill"><span class="pill-dot"></span>Cisco Networking & Security</div>
+      </div>
+    </div>
+
+    <!-- SERVICES / ENGINEERING EXPERTISE -->
+    <section id="services" class="section-padding">
+      <div class="container">
+        
+        <div class="section-header">
+          <div>
+            <p class="section-tag">/ CAPABILITIES</p>
+            <h2 class="section-title">What I Engineer & Deploy</h2>
+          </div>
+          <p class="section-subtitle">
+            Bridging bare-metal hardware, real-time industrial robotics, and robust data infrastructure.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          
+          <!-- Card 1 -->
+          <div class="bento-card">
+            <div>
+              <div class="card-top">
+                <span class="card-index">01</span>
+                <div class="card-icon-box">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v2M12 2v2M17 20v2M17 2v2M2 12h2M2 17h2M2 7h2M20 12h2M20 17h2M20 7h2M7 20v2M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>
+                </div>
+              </div>
+              <h3 class="card-title">Embedded Systems & Firmware</h3>
+              <p class="card-text">
+                Developing responsive firmware on Raspberry Pi Pico, Arduino, and microcontrollers using MicroPython and C/C++. Implementing multi-sensor sampling with noise-averaging algorithms and I2C LCD telemetry.
+              </p>
+            </div>
+            <div class="card-tags">
+              <span class="tag">Raspberry Pi Pico</span>
+              <span class="tag">MicroPython</span>
+              <span class="tag">C / C++</span>
+              <span class="tag">I2C / SPI</span>
+              <span class="tag">Sensors</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bento-card">
+            <div>
+              <div class="card-top">
+                <span class="card-index">02</span>
+                <div class="card-icon-box">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8M16 4h4v4M4 16v4h4M20 16v4h-4"/><rect width="10" height="10" x="7" y="7" rx="2"/></svg>
+                </div>
+              </div>
+              <h3 class="card-title">Industrial Robotics & Automation</h3>
+              <p class="card-text">
+                Hands-on programming of 6-axis KUKA KR series robots via smartPAD and KRC4 controllers. Tool Center Point (TCP) and Base coordinate system calibration, PTP/LIN paths, and Spline block motion optimization.
+              </p>
+            </div>
+            <div class="card-tags">
+              <span class="tag">KUKA KRC4</span>
+              <span class="tag">KRL</span>
+              <span class="tag">smartPAD</span>
+              <span class="tag">Spline Blocks</span>
+              <span class="tag">PLC Interlocks</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bento-card">
+            <div>
+              <div class="card-top">
+                <span class="card-index">03</span>
+                <div class="card-icon-box">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+                </div>
+              </div>
+              <h3 class="card-title">Cross-Platform Serial & IoT Pipelines</h3>
+              <p class="card-text">
+                Architecting structured JSON communication protocols over USB serial across macOS (<code class="font-mono">/dev/tty.usbmodem</code>) and Windows (<code class="font-mono">COM</code>). Building background Python daemons with ring-buffering and cloud sync.
+              </p>
+            </div>
+            <div class="card-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Serial Streaming</span>
+              <span class="tag">JSON Protocol</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">ISO 8601</span>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bento-card">
+            <div>
+              <div class="card-top">
+                <span class="card-index">04</span>
+                <div class="card-icon-box">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+              </div>
+              <h3 class="card-title">Software Engineering & Networks</h3>
+              <p class="card-text">
+                Strong fundamentals in algorithms, data structures, and computer architecture. Certified in Cisco Networking Basics & Cybersecurity, with disciplined Git version control and clean modular code standards.
+              </p>
+            </div>
+            <div class="card-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">Git Workflow</span>
+              <span class="tag">Cisco CCNA Prep</span>
+              <span class="tag">Cybersecurity</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED ENGINEERING PROJECTS -->
+    <section id="projects" class="section-padding section-border-top">
+      <div class="container">
+        
+        <div class="section-header">
+          <div>
+            <div class="project-count-badge">
+              <p class="section-tag">/ SELECTED WORK</p>
+              <span class="count-pill">3 CORE PROJECTS</span>
+            </div>
+            <h2 class="section-title">Featured Engineering</h2>
+          </div>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link-arrow">
+            <span>View all on GitHub</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+          </a>
+        </div>
+
+        <div class="projects-stack">
+          
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-visual bg-tech-1">
+              <div class="project-visual-header">
+                <span class="project-pill-label">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+                  <span>iot-plant-telemetry</span>
+                </span>
+                <span class="project-date">2025 – 2026</span>
+              </div>
+              <div class="project-visual-footer">
+                <div>
+                  <h3 class="project-hero-title">IoT Telemetry & Cloud Bridge</h3>
+                  <p class="project-hero-sub">MicroPython · USB Serial JSON · REST Cloud Gateway</p>
+                </div>
+                <div class="project-hero-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Embedded & IoT Systems</span>
+                <div class="project-links">
+                  <span class="badge-status">Production Verified</span>
+                </div>
+              </div>
+              <h4 class="project-title">End-to-End Plant Monitoring & Telemetry Pipeline</h4>
+              <p class="project-desc">
+                Engineered a comprehensive IoT telemetry platform reading multi-sensor arrays (temperature, humidity, soil moisture, light) via Raspberry Pi Pico. Implemented digital noise filtering, live I2C LCD telemetry, custom JSON serial streaming over USB, and a cross-platform Python desktop agent syncing securely with a remote REST API via ISO-8601 payloads and API key headers.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tag">Raspberry Pi Pico</span>
+                <span class="tag">MicroPython</span>
+                <span class="tag">Python 3</span>
+                <span class="tag">I2C LCD</span>
+                <span class="tag">Serial Protocol</span>
+                <span class="tag">REST API</span>
+                <span class="tag">Git</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-visual bg-tech-2">
+              <div class="project-visual-header">
+                <span class="project-pill-label">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+                  <span>kuka-robotic-cell</span>
+                </span>
+                <span class="project-date">2026</span>
+              </div>
+              <div class="project-visual-footer">
+                <div>
+                  <h3 class="project-hero-title">KUKA Industrial Robot Cell</h3>
+                  <p class="project-hero-sub">KUKA KRC4 · KRL Programming · Spline Path Optimization</p>
+                </div>
+                <div class="project-hero-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Industrial Automation & Robotics</span>
+                <div class="project-links">
+                  <span class="badge-status">Robotics Certified</span>
+                </div>
+              </div>
+              <h4 class="project-title">6-Axis Industrial Robotic Cell Programming</h4>
+              <p class="project-desc">
+                Programmed and commissioned KUKA industrial robots using the smartPAD interface and KUKA Robot Language (KRL). Configured Tool Center Point (TCP) and Base coordinate systems, designed point-to-point (PTP) and continuous paths, applied Spline blocks for high-precision motion optimization, and integrated gripper I/O triggers with cell safety interlocks.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tag">KUKA KR</span>
+                <span class="tag">KRC4 Controller</span>
+                <span class="tag">KRL</span>
+                <span class="tag">smartPAD</span>
+                <span class="tag">TCP / Base Calibration</span>
+                <span class="tag">Safety Protocols</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-visual bg-tech-3">
+              <div class="project-visual-header">
+                <span class="project-pill-label">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+                  <span>microcontroller-lab</span>
+                </span>
+                <span class="project-date">2024 – 2026</span>
+              </div>
+              <div class="project-visual-footer">
+                <div>
+                  <h3 class="project-hero-title">Embedded Microcontroller Lab</h3>
+                  <p class="project-hero-sub">C/C++ · Arduino IDE · PlatformIO · Hardware Interfacing</p>
+                </div>
+                <div class="project-hero-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Hardware Prototyping</span>
+                <div class="project-links">
+                  <span class="badge-status">Hardware Tested</span>
+                </div>
+              </div>
+              <h4 class="project-title">Sensor Fusion & Embedded Systems Prototyping</h4>
+              <p class="project-desc">
+                Designed modular microcontroller firmware implementations utilizing Arduino and C/C++. Built hardware integrations using ultrasonic distance sensors, analog moisture sensors, environmental probes, servo actuators, and serial debuggers for real-time robotic prototyping.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tag">Arduino</span>
+                <span class="tag">C++</span>
+                <span class="tag">PlatformIO</span>
+                <span class="tag">Actuators & Servos</span>
+                <span class="tag">Analog/Digital Sensors</span>
+                <span class="tag">UART / SPI</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & EDUCATION SECTION -->
+    <section id="about" class="section-padding section-border-top">
+      <div class="container">
+        
+        <div class="section-header">
+          <div>
+            <p class="section-tag">/ BACKGROUND</p>
+            <h2 class="section-title">Academic & Technical Foundation</h2>
+          </div>
+          <p class="section-subtitle">
+            Solid foundations in computer engineering, formal algorithms, and verified industry credentials.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Education Column -->
+          <div class="about-card">
+            <h3 class="about-card-title">
+              <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>Education</span>
+            </h3>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-date">2023 — Present</span>
+                <h4 class="timeline-title">B.Sc. in Automation and Applied Informatics</h4>
+                <p class="timeline-org">Technical University of Civil Engineering Bucharest (UTCB)</p>
+                <p class="timeline-desc">
+                  Focused on Computer Architecture, Java & C++ programming, Applied Mathematics, Control Systems, and Microcontroller interfacing.
+                </p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-date">2019 — 2023</span>
+                <h4 class="timeline-title">High School Baccalaureate — Computer Science Track</h4>
+                <p class="timeline-org">Gheorghe Surdu High School</p>
+                <p class="timeline-desc">
+                  Intensive specialization in Mathematics & Computer Science, covering algorithm design, data structures, and foundational programming.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications & Languages Column -->
+          <div class="about-card">
+            <h3 class="about-card-title">
+              <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-2 5 4-2 4 2-2-5"/><circle cx="12" cy="9" r="6"/></svg>
+              <span>Certifications & Languages</span>
+            </h3>
+
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-badge">CISCO</div>
+                <div>
+                  <h4 class="cert-title">Introduction to Cybersecurity</h4>
+                  <p class="cert-org">Cisco Networking Academy · 2026</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge">CISCO</div>
+                <div>
+                  <h4 class="cert-title">Networking Basics</h4>
+                  <p class="cert-org">Cisco Networking Academy · 2026</p>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="about-card-title" style="margin-top: 2rem;">
+              <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              <span>Languages</span>
+            </h3>
+
+            <div class="lang-grid">
+              <div class="lang-pill">
+                <span class="lang-name">English</span>
+                <span class="lang-level">Advanced (Professional)</span>
+              </div>
+              <div class="lang-pill">
+                <span class="lang-name">Romanian</span>
+                <span class="lang-level">Native</span>
+              </div>
+              <div class="lang-pill">
+                <span class="lang-name">Italian</span>
+                <span class="lang-level">Beginner</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-padding section-border-top">
+      <div class="container contact-container">
+        
+        <div class="contact-card">
+          <div class="contact-header">
+            <span class="section-tag">/ GET IN TOUCH</span>
+            <h2 class="contact-title">Let's build something remarkable.</h2>
+            <p class="contact-subtitle">
+              Open to embedded engineering opportunities, industrial robotics projects, and firmware collaborations.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:mihaiadrian12340000@yahoo.com" class="contact-btn">
+              <div class="contact-btn-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+              </div>
+              <div class="contact-btn-info">
+                <span class="contact-btn-label">Email Directly</span>
+                <span class="contact-btn-val">mihaiadrian12340000@yahoo.com</span>
+              </div>
+              <svg class="icon contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+            </a>
+
+            <a href="tel:+40738149315" class="contact-btn">
+              <div class="contact-btn-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-btn-info">
+                <span class="contact-btn-label">Call / WhatsApp</span>
+                <span class="contact-btn-val">+40 738 149 315</span>
+              </div>
+              <svg class="icon contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+            </a>
+          </div>
+
+          <div class="contact-footer">
+            <p class="location-text">📍 Based in Bucharest, Romania · Open to Remote & On-site</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© 2026 Mihai Adrian Vasilescu. Engineered with precision.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
