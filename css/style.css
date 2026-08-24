@@ -19,7 +19,7 @@
   --accent-emerald-bg: rgba(16, 185, 129, 0.1);
   --accent-emerald-border: rgba(16, 185, 129, 0.2);
 
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
   --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.02);
@@ -142,9 +142,11 @@ a {
 
 .scroll-progress-fill {
   height: 100%;
-  width: 0%;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: left;
   background: var(--text-main);
-  transition: width 0.1s ease-out;
+  transition: transform 0.1s ease-out;
 }
 
 /* Floating Glass Navbar */
@@ -426,10 +428,8 @@ a {
   flex-direction: column;
 }
 
-.text-gradient {
-  background: linear-gradient(135deg, #111111 20%, #444444 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.text-accent {
+  color: var(--accent-emerald);
 }
 
 .hero-description {
@@ -772,6 +772,26 @@ a {
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+.bg-tech-4 {
+  background: linear-gradient(135deg, #1e1b30 0%, #110f1c 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bg-tech-5 {
+  background: linear-gradient(135deg, #2c1810 0%, #170c08 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bg-tech-6 {
+  background: linear-gradient(135deg, #0f2530 0%, #08141a 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bg-tech-7 {
+  background: linear-gradient(135deg, #331f12 0%, #180d06 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
 .project-visual-header {
   display: flex;
   align-items: center;
@@ -855,6 +875,12 @@ a {
   color: var(--text-light);
 }
 
+.project-links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
 .badge-status {
   font-size: 0.7rem;
   font-weight: 700;
@@ -884,6 +910,41 @@ a {
   gap: 0.45rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--border-subtle);
+}
+
+.project-evidence {
+  margin-bottom: 1.75rem;
+}
+
+.evidence-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin-bottom: 0.6rem;
+}
+
+.evidence-terminal {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--text-main);
+  background: rgba(0, 0, 0, 0.035);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.evidence-image {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-sm);
 }
 
 /* ==========================================================================

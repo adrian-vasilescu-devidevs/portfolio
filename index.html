@@ -10,7 +10,7 @@
   <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -97,7 +97,7 @@
         <div class="hero-heading-wrapper">
           <h1 class="hero-title">
             <span class="title-line">AUTOMATION &</span>
-            <span class="title-line text-gradient">EMBEDDED</span>
+            <span class="title-line text-accent">EMBEDDED</span>
             <span class="title-line">ENGINEER</span>
           </h1>
         </div>
@@ -419,6 +419,238 @@
                 <span class="tag">Actuators & Servos</span>
                 <span class="tag">Analog/Digital Sensors</span>
                 <span class="tag">UART / SPI</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFTWARE & DATA PROJECTS SECTION -->
+    <section id="software-projects" class="section-padding section-border-top">
+      <div class="container">
+
+        <div class="section-header">
+          <div>
+            <div class="project-count-badge">
+              <p class="section-tag">/ SOFTWARE &amp; DATA</p>
+              <span class="count-pill">4 SOFTWARE PROJECTS</span>
+            </div>
+            <h2 class="section-title">Automation &amp; Full-Stack Engineering</h2>
+          </div>
+          <a href="https://github.com/adrian-vasilescu-devidevs" target="_blank" rel="noopener noreferrer" class="link-arrow">
+            <span>View all on GitHub</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+          </a>
+        </div>
+
+        <div class="projects-stack">
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-visual bg-tech-4">
+              <div class="project-visual-header">
+                <span class="project-pill-label">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+                  <span>auto-scraper-ro</span>
+                </span>
+                <span class="project-date">2026</span>
+              </div>
+              <div class="project-visual-footer">
+                <div>
+                  <h3 class="project-hero-title">Car Market Research Pipeline</h3>
+                  <p class="project-hero-sub">Python 3.12 · httpx · Pydantic v2 · OLS Regression</p>
+                </div>
+                <div class="project-hero-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Data Engineering &amp; Web Scraping</span>
+                <div class="project-links">
+                  <span class="badge-status">Production Tested</span>
+                </div>
+              </div>
+              <h4 class="project-title">Multi-Source Market Study for Used-Car Pricing</h4>
+              <p class="project-desc">
+                Concurrent async scraping across OLX and Autovit — pulls structured JSON straight out of server-rendered HTML instead of driving a headless browser, with AutoUncle as a secondary cross-check source. Fuzzy cross-site deduplication clusters listings by make, model, year, mileage and price, and a hand-solved OLS regression (year + mileage) estimates fair market price per listing. Per-listing checkpointing survives a mid-run crash without losing collected data. Deliberately excludes mobile.de — its robots.txt explicitly forbids scraping, a documented ethical call, not an oversight.
+              </p>
+              <div class="project-evidence">
+                <span class="evidence-label">Real output — live run</span>
+                <pre class="evidence-terminal">$ uv run python scripts/market_study.py --make volkswagen --model golf --max-price-eur 5000
+
+152 anunțuri unice (168 brut, 16 duplicate cross-site eliminate)
+preț median 3.925 EUR · min 237 · max 5.000
+10 oportunități sub prețul așteptat pentru an+km
+
+  400 EUR (estimat 1.893, -78.9%)  2001 · 345.000 km · autouncle
+1.250 EUR (estimat 4.245, -70.6%)  2013 · 300.000 km · olx
+1.200 EUR (estimat 3.571, -66.4%)  2009 · 230.000 km · olx</pre>
+              </div>
+              <div class="project-tech-tags">
+                <span class="tag">Python 3.12</span>
+                <span class="tag">httpx</span>
+                <span class="tag">asyncio</span>
+                <span class="tag">Pydantic v2</span>
+                <span class="tag">OLS Regression</span>
+                <span class="tag">pytest</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card">
+            <div class="project-visual bg-tech-5">
+              <div class="project-visual-header">
+                <span class="project-pill-label">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+                  <span>pc-parts-scraper-ro</span>
+                </span>
+                <span class="project-date">2026</span>
+              </div>
+              <div class="project-visual-footer">
+                <div>
+                  <h3 class="project-hero-title">Automated Deal-Detection Monitor</h3>
+                  <p class="project-hero-sub">curl_cffi · LaunchAgent Scheduling · macOS Notifications</p>
+                </div>
+                <div class="project-hero-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Automation &amp; Monitoring</span>
+                <div class="project-links">
+                  <span class="badge-status">Live in Production</span>
+                </div>
+              </div>
+              <h4 class="project-title">Continuous Bargain Scanner for Used PC Parts</h4>
+              <p class="project-desc">
+                Runs unattended, not on demand — a LaunchAgent scans OLX every 2 hours for GPUs, CPUs and PSUs under budget. Uses curl_cffi with TLS fingerprint impersonation, since OLX blocks plain httpx at the WAF level. Flags a bargain when a listing prices below the median of its matched-model group (parsed from freeform titles by regex), then fires a native macOS notification. Ships with a real production fix baked in: the first live run flooded 115 notifications in one pass, now rate-limited to the top N by discount while every find still lands in a permanent deals history.
+              </p>
+              <div class="project-evidence">
+                <span class="evidence-label">Real output — live scan</span>
+                <pre class="evidence-terminal">$ uv run python scripts/scan.py --max-price-ron 4000
+
+gpu: 328 unice, 16 chilipiruri
+cpu: 348 unice, 21 chilipiruri
+psu: 332 unice, 20 chilipiruri
+57 chilipiruri totale, 29 noi logate în deals.md
+
+ 90 lei (mediana 400, -77.5%)  GTX 1070ti / GTX 1650
+ 80 lei (mediana 300, -73.3%)  GTX 760 2GB
+350 lei (mediana 1175, -70.2%) Ryzen 5 3600</pre>
+              </div>
+              <div class="project-tech-tags">
+                <span class="tag">Python 3.12</span>
+                <span class="tag">curl_cffi</span>
+                <span class="tag">Pydantic v2</span>
+                <span class="tag">LaunchAgent</span>
+                <span class="tag">Regex Matching</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card">
+            <div class="project-visual bg-tech-6">
+              <div class="project-visual-header">
+                <span class="project-pill-label">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+                  <span>nutrition-tracker</span>
+                </span>
+                <span class="project-date">2026</span>
+              </div>
+              <div class="project-visual-footer">
+                <div>
+                  <h3 class="project-hero-title">Full-Stack Nutrition Tracker</h3>
+                  <p class="project-hero-sub">FastAPI · Vanilla JS SPA · PWA · SQLite</p>
+                </div>
+                <div class="project-hero-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Full-Stack Web Application</span>
+                <div class="project-links">
+                  <span class="badge-status">Daily Active Use</span>
+                </div>
+              </div>
+              <h4 class="project-title">Macro Tracking With Live Local Grocery Pricing</h4>
+              <p class="project-desc">
+                FastAPI backend paired with a build-free vanilla JS SPA, installable as a PWA with an offline app shell. Barcode scanning (native BarcodeDetector, zxing fallback) looks products up against OpenFoodFacts, while a LaunchAgent ingests the daily Lidl RO price sheet (~2,500 SKUs) so every logged gram carries a real, dated cost. Weight-trend projections run an EWMA smoother over BMR/TDEE estimates (Mifflin-St Jeor / Katch-McArdle).
+              </p>
+              <div class="project-evidence">
+                <span class="evidence-label">Real screenshot — logged day</span>
+                <img class="evidence-image" src="img/case-studies/nutritie-desktop.png" alt="Nutriție daily tracking screen showing real logged meals, macro progress bars and daily cost in lei">
+              </div>
+              <div class="project-tech-tags">
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Vanilla JS SPA</span>
+                <span class="tag">PWA / Service Worker</span>
+                <span class="tag">OpenFoodFacts API</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card">
+            <div class="project-visual bg-tech-7">
+              <div class="project-visual-header">
+                <span class="project-pill-label">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19h8M4 17l6-6-6-6"/></svg>
+                  <span>coffee-roastery</span>
+                </span>
+                <span class="project-date">2026</span>
+              </div>
+              <div class="project-visual-footer">
+                <div>
+                  <h3 class="project-hero-title">Full-Stack Ecommerce Storefront</h3>
+                  <p class="project-hero-sub">Next.js · Stripe · Resend · Postgres (Neon)</p>
+                </div>
+                <div class="project-hero-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Full-Stack Web &amp; Commerce</span>
+                <div class="project-links">
+                  <span class="badge-status">Live in Production</span>
+                  <a href="https://coffee-roastery-sandy.vercel.app" target="_blank" rel="noopener noreferrer" class="link-arrow">
+                    <span>View live site</span>
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10M7 17 17 7"/></svg>
+                  </a>
+                </div>
+              </div>
+              <h4 class="project-title">Real Checkout, Real Email, Real Admin — Not a Mockup</h4>
+              <p class="project-desc">
+                A micro-lot coffee storefront built as a portfolio piece to prove that a professional ecommerce build actually works end to end, not just looks like it does. Real Stripe checkout in test mode with server-side price and stock validation, real transactional email via Resend (order confirmation, newsletter welcome) with idempotency keys against Stripe's at-least-once webhook delivery. Optional customer accounts (Auth.js, bcrypt) show a buyer their own order history; an admin role manages every order's fulfillment status and each product's live inventory from a real dashboard, backed by Postgres (Neon) rather than a static catalog.
+              </p>
+              <div class="project-evidence">
+                <span class="evidence-label">Real screenshot — live production site</span>
+                <img class="evidence-image" src="img/case-studies/coffee-roastery-desktop.png" alt="Parcel storefront homepage showing the current coffee lot, its price, and tasting notes">
+              </div>
+              <div class="project-tech-tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Stripe</span>
+                <span class="tag">Resend</span>
+                <span class="tag">Postgres (Neon)</span>
+                <span class="tag">Auth.js</span>
+                <span class="tag">Tailwind CSS</span>
               </div>
             </div>
           </article>
